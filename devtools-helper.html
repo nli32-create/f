@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevTools Helper</title>
+</head>
+<body>
+  <button id="open-devtools-help">Open Inspect</button>
+
+  <script>
+    document.getElementById('open-devtools-help').addEventListener('click', () => {
+      const isMac = /Mac|iPhone|iPad|iPod/.test(navigator.platform);
+      const shortcut = isMac ? 'Cmd + Option + I' : 'Ctrl + Shift + I';
+      alert(`Press ${shortcut} (or F12) to open Chrome Inspect/DevTools.`);
+    });
+  </script>
+</body>
+</html>
